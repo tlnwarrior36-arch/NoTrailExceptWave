@@ -1,0 +1,17 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "tlnwarrior222.notrailexceptwave",
+	"name": "NoTrailExceptWave",
+	"version": "v1.0.0",
+	"developer": "TLNWARRIOR222",
+	"description": "Removes all vehicle trails in Geometry Dash, except for the Wave. Clean gameplay, zero distractions.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
